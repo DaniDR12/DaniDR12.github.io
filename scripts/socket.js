@@ -50,12 +50,10 @@ window.addEventListener('DOMContentLoaded', () => {
         const status = data.discord_status || 'offline';
         statusBadge.className = 'status-circle ' + status;
 
-        const statusMap = {
-            online: 'En línea',
-            idle: 'Ausente',
-            dnd: 'No molestar',
-            offline: 'Desconectado'
-        };
+        const en = typeof currentLanguage !== 'undefined' && currentLanguage === 'en';
+        const statusMap = en
+            ? { online: 'Online', idle: 'Idle', dnd: 'Do not disturb', offline: 'Offline' }
+            : { online: 'En línea', idle: 'Ausente', dnd: 'No molestar', offline: 'Desconectado' };
         statusText.textContent = statusMap[status] || 'Desconocido';
         if (statusPill) statusPill.textContent = `● ${statusMap[status] || 'desconocido'}`;
 
