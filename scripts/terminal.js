@@ -32,9 +32,9 @@
             { text: tr('  clear         limpiar la terminal', '  clear         clear the terminal'), cls: 'dim' },
         ],
         whoami: () => [
-            { text: tr('dani — estudiante de Ingeniería Informática', 'dani — Computer Engineering student'), cls: 'accent' },
-            { text: tr('rol: seguridad · infraestructura · automatización', 'role: security · infrastructure · automation'), cls: '' },
-            { text: tr('ubicación: España · disponible para Erasmus, otoño 2026', 'location: Spain · available for Erasmus, fall 2026'), cls: 'muted' },
+            { text: tr('dani — Ingeniero Informático (recién graduado)', 'dani — Computer Engineering graduate'), cls: 'accent' },
+            { text: tr('objetivo: ciberseguridad defensiva · administración de sistemas', 'target: defensive security · systems administration'), cls: '' },
+            { text: tr('ubicación: España · abierto a oportunidades', 'location: Spain · open to opportunities'), cls: 'muted' },
         ],
         focus: () => (scrollToId('focus'), [
             { text: 'SEC-01  hardening', cls: 'alt' },
